@@ -1,0 +1,6 @@
+data/*.db
+data/summary_*.csv
+airflow/airflow.db
+airflow/logs/
+.venv/
+__pycache__/
